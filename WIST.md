@@ -9,5 +9,13 @@ The overall organization of the testbed is illustrated as follows:
 ![](https://github.com/real-xinu/xinu-iota/blob/master/images/testbed.png)
 
 
+The key components of the testbed are listed as follows:
+* Topology generator 
+* Management application 
+* Testbed server
+* Nodes
+* Border router
+* Remote file server
+
 ***
  
