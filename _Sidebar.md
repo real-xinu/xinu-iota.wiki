@@ -3,7 +3,7 @@
 * [[Glossary of Terms]]
 * [[List of Projects]]
   * [[WIST]]
-  * [[Development of WiSUN-FAN Protocols]]
+  * [[Iota]]
 
 
 **Getting Started**
