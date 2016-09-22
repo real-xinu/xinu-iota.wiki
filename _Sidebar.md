@@ -4,5 +4,5 @@
 
 
 **Getting Started**
-* [[Building]]
+* [[Getting to know XINU]]
 * [[Tutorials]]
