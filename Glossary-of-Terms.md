@@ -8,7 +8,7 @@ This page help you understand all the abbreviations we use in our project.
 ***
 
 
-<a id="1"name="term1">**WIST**: Wi-SUN FAN Protocol Emulation Testbed.</a>
+> <a id="1"name="term1">**WIST**: Wi-SUN FAN Protocol Emulation Testbed.</a>
 
 
 ***
