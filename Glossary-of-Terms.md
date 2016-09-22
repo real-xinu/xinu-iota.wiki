@@ -4,4 +4,4 @@ This page help you understand all the abbreviations we use in our project.
 * <a href=#term1>WIST</a>
 
 
-<a id=”term1”name=”term1”>WiSUN-FAN Protocol Emulation Testbed</a>
+<a id="term1"name="term1">WiSUN-FAN Protocol Emulation Testbed</a>
