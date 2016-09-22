@@ -5,7 +5,7 @@
 
 
 **Getting Started**
-* [[Setup]]
+* [[Configuration and Setup]]
 * [[Tutorials]]
 
 **Developers**
