@@ -10,9 +10,9 @@ The overall organization of the testbed is illustrated as follows:
 
 
 The key components of the testbed are listed as follows:
-* [Topology generator](https://github.com/real-xinu/xinu-iota/wiki/Glossary-of-Terms#topgen) 
-* [Management application](https://github.com/real-xinu/xinu-iota/wiki/Glossary-of-Terms#mgmtapp)
-* [Testbed server](https://github.com/real-xinu/xinu-iota/wiki/Glossary-of-Terms#tserver)
+* [Topology generator](https://github.com/real-xinu/xinu-iota/wiki/topgen) 
+* [Management application](https://github.com/real-xinu/xinu-iota/wiki/mgmtapp)
+* [Testbed server](https://github.com/real-xinu/xinu-iota/wiki/tserver)
 * Nodes
 * Border router
 * Remote file server
