@@ -1,6 +1,6 @@
 **Project Information**
 * [[Overview]]
-*[[Glossary of Terms]]
+* [[Glossary of Terms]]
 
 
 **Getting Started**
