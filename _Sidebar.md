@@ -2,6 +2,7 @@
 * [[Overview]]
 * [[Glossary of Terms]]
 * [[List of Projects]]
+  * [[WIST]]
 
 
 **Getting Started**
