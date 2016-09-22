@@ -5,6 +5,7 @@ of [Wi-SUN](https://github.com/real-xinu/xinu-iota/wiki/Glossary-of-Terms#term2)
 
 The overall organization of the testbed is illustrated as follows:
 
+
 ![](https://github.com/real-xinu/xinu-iota/blob/master/images/testbed.png)
 
 
