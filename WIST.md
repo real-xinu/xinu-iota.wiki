@@ -4,7 +4,7 @@
 of [Wi-SUN](https://github.com/real-xinu/xinu-iota/wiki/Glossary-of-Terms#term2) FAN protocols. The testbed provides layer 2 connectivity for a mesh network without needing to emulate physical layer signals and interference. 
 ***
 The overall organization of the testbed is illustrated in Fig
-[Testbed](https://github.com/real-xinu/xinu-iota/blob/master/images/testbed.png)
+![Testbed](https://github.com/real-xinu/xinu-iota/blob/master/images/testbed.png)
 
 
 
