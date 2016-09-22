@@ -4,5 +4,5 @@
 
 
 **Getting Started**
-*[[Building]]
-*[[Tutorials]]
+* [[Building]]
+* [[Tutorials]]
