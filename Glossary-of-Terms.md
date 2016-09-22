@@ -13,4 +13,4 @@ This page help you understand all the abbreviations we use in our project.
 
 ***
 
-<a id="2"name="term2">**Wi-SUN**: Wi-SUN is a leading global industry alliance promoting interoperable wireless standards based solutions for the Internet of Things.</a>
+> <a id="2"name="term2">**Wi-SUN**: Wi-SUN is a leading global industry alliance promoting interoperable wireless standards based solutions for the Internet of Things.</a>
