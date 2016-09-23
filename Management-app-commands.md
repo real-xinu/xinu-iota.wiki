@@ -5,5 +5,5 @@ Management applications supports the following commands:
 
 * **download  n|t|b  NNN file**: Allocate NNN backends as wireless nodes, testbed server, or border router and perform the cs-console 'download' function for each, using the specified file.  The value of NNN must be greater than zero, and the total number of allocated nodes plus border routers must not exceed 46 (because border routers also receive a node ID). Furthermore, only one testbed server can be allocated.
 
-* **pcycle  t|b1|b2|NNN**: Powercycle a computer which have been assigned as a testbed server (t), the first or second border router (b1, b2), or a node with ID NNN. Note that a testbed server must have been allocated previously with a download command, and NNN must be between 0 and NNN-1, where NNN was the number of wireless nodes allocated previously. 
+* **pcycle  t|b1|b2|NNN**: Powercycle a computer which is assigned as a testbed server (t), the first or second border router (b1, b2), or a node with ID NNN. Note that a testbed server must have been allocated previously with a download command, and the node ID NNN must be between 0 and NNN-1, where NNN was the number of wireless nodes allocated previously. 
 					
