@@ -3,5 +3,7 @@ Management applications supports the following commands:
 
 * **cleanup**: Remove any existing allocation of backends by stopping the operations of existing allocation of backends including the nodes that are not in the current active network topology.
 
-* **download  n|t|b  NNN file**: Allocate NNN backends as wireless nodes, testbed server, or border router and perform the cs-console 'download' function for each, using the specified file.  The value of NNN must be greater than zero, and the total number of allocated nodes plus border routers must not exceed 46 (because border routers also receive a node ID). Furthermore, only one testbed server can be allocated.  
+* **download  n|t|b  NNN file**: Allocate NNN backends as wireless nodes, testbed server, or border router and perform the cs-console 'download' function for each, using the specified file.  The value of NNN must be greater than zero, and the total number of allocated nodes plus border routers must not exceed 46 (because border routers also receive a node ID). Furthermore, only one testbed server can be allocated.
+
+* **pcycle  t|b1|b2|NNN**: Powercycle the testbed server (a testbed server must have been allocated previously with a download command), the first and second border routers, and the node with ID NNN (NNN must be between 0 and NNN-1, where NNN was the number of wireless nodes allocated previously).  
 					
