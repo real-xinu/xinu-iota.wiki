@@ -8,7 +8,5 @@ The management app is named **tbed**, and can be  invoked in three different way
 * `./tbed   <commands_file>   <server's IP>   (-f | -s)`: it reads commands from a script of commands and writes output to the stdout (-s) or  into a result file (-f) under the results directory. For this case, the setup script can be excluded from the script since we assume that the setup phase is done in advance and the testbed server is running. 
 
 
-Whether input comes from a user or a command file, the command syntax remains the same. Each line contains a command of the form:
-
-                                        `action  optional_arguments`
+Whether input comes from a user or a command file, the command syntax remains the same. Each line contains a command of the form:  **action**  <optional_arguments>
 
