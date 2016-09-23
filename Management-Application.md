@@ -9,5 +9,6 @@ The management app is named **tbed**, and can be  invoked in three different way
 
 
 Whether input comes from a user or a command file, the command syntax remains the same. Each line contains a command of the form:
-                                         >  action  optional_arguments
+
+                                        ` >  action  optional_arguments`
 
