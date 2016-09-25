@@ -1,3 +1,3 @@
 **Testbed server** is a customized version of xinu which is responsible for two main tasks:
-  * Uses [Control Protocol](https://github.com/real-xinu/xinu-iota/wiki/Control_protocol) to accept commands from the [Management application](https://github.com/real-xinu/xinu-iota/wiki/Management-Application).
+  * Uses [Control Protocol](https://github.com/real-xinu/xinu-iota/wiki/Control_protocol) to accept commands from the [Management application](https://github.com/real-xinu/xinu-iota/wiki/Management-Application). Management application sends message associated with each command over UDP on port 55000 using [Control Protocol](https://github.com/real-xinu/xinu-iota/wiki/Control_protocol). 
   * Uses [Server to node protocol](https://github.com/real-xinu/xinu-iota/wiki/TS-N) to communicate with the nodes over Ethernet.  
