@@ -8,7 +8,6 @@ Management applications supports the following commands:
 * **pcycle  t|b1|b2|NNN**: Powercycle a computer which is assigned as a testbed server (t), the first or second border router (b1, b2), or a node with ID NNN. Note that a testbed server must have been allocated previously with a download command, and the node ID NNN must be between 0 and NNN-1, where NNN was the number of wireless nodes allocated previously. 
 
  
-
 * **delay K**: Delay for K msec. Delay will be important when a command changes the connectivity because RPL will need time to converge or we want to wait until some other change takes place. This command is useful when you want to wait for a specific period of time to make sure the testbed server and the nodes joined to the testbed successfully and ready to run the emulation scenarios.  
 
 * **xoff  NNN|-all**: Send an XOFF to the node with ID (or name) NNN or to all nodes. This command is for stopping transmission of TYPE B frames between the nodes. 
@@ -18,5 +17,14 @@ Management applications supports the following commands:
 * **nping  NNN|-all**: Send a PING message to the node with ID (or name) NNN or to all nodes. This command is for debugging purposes to obtain the status of a node which can be: **Alive**, **Not responding**, or **Not in the current active topology**. 
 
 
+* **offline**: Send an OFFLINE message to the testbed server and cease all interaction with the nodes.
 
+* **online**: Send an ONLINE message to the testbed server and resume all interaction with the nodes.
+
+* **topdump**: Send a TOP_REQ message to retrieve a dump of the topology. The information in the dumped topology are listed as follows:
+  * Number of nodes
+  * The node ID
+  * The node's status
+  * The multicast address of each node
+  * The neighbors of each node 
 					
