@@ -15,7 +15,7 @@ Management applications supports the following commands:
 
 * **xon  NNN|-all**: Send an XON to the node with ID (or name) NNN or to all nodes. This command is for resuming transmission of TYPE B frames between the nodes. 
 
-* **nping  NNN|-all**: Send a PING message to the node with ID (or name) NNN or to all nodes. This command is for debugging purposes to obtain the status of a node which can be: **Alive**, **Not responding**, **Not in the current active topology**. 
+* **nping  NNN|-all**: Send a PING message to the node with ID (or name) NNN or to all nodes. This command is for debugging purposes to obtain the status of a node which can be: **Alive**, **Not responding**, or **Not in the current active topology**. 
 
 
 
