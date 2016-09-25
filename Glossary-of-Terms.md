@@ -5,8 +5,9 @@ This page help you understand all the abbreviations we use in our project.
 * <a href="#term1">WIST</a>
 * <a href="#term2">Wi-SUN</a>
 
+***
 
-<a id="1"name="term1">**BBB**: BeagleBone Black is a low-power, community-supported development platform for developers which includes an ARM Cortex processor</a>
+<a id="1"name="term0">**BBB**: BeagleBone Black is a low-power, community-supported development platform for developers which includes an ARM Cortex processor</a>
 
 ***
 
