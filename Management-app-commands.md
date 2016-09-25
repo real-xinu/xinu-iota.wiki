@@ -36,4 +36,4 @@ Management applications supports the following commands:
 
 * **tshutdown tserver file**: Send a C_SHUTDOWN message to testbed server and reboot the testbed server with an arbitrary image.
 
-
+* **getmap**: Send a C_MAP message to testbed server to retrieve the mapping list between the nodes' name and IDs in the current active network topology. 
