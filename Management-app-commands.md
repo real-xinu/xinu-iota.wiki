@@ -21,8 +21,8 @@ Management applications supports the following commands:
 
 * **online**: Send an ONLINE message to the testbed server and resume all interaction with the nodes.
 
-* **topdump**: Send a TOP_REQ message to retrieve a dump of the topology. The information in the dumped topology are listed as follows:
-  * Number of nodes
+* **topdump**: Send a TOP_REQ message to retrieve a dump of the topology. The information elements in the dumped topology are listed as follows:
+  * The Number of nodes in the current active topology
   * The node ID
   * The node's status
   * The multicast address of each node
