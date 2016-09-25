@@ -32,7 +32,7 @@ Management applications supports the following commands:
 
 * **ts_find**: Send a C_TS_REQ message to find testbed server(s) that are running.  The output is a list of IPv4 addresses of machines running testbed servers and the time the server has been running. 
 
-* **ts_check**: Send a C_TS_REQ message to find testbed server(s) that are running.  If more than 1 respond, the management app exits with an error message.
+* **ts_check**: Send a C_TS_REQ message to find testbed server(s) that are running.  The output is a list of IPv4 addresses of machines running testbed servers and the time the server has been running. If more than 1 respond, the management app exits with an error message.
 
 * **tshutdown tserver file**: Send a C_SHUTDOWN message to testbed server and reboot the testbed server with an arbitrary image.
 
