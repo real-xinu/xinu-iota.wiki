@@ -7,7 +7,7 @@ This page help you understand all the abbreviations we use in our project.
 
 ***
 
->  <a id="0"name="term0">**BBB**: BeagleBone Black is a low-power, community-supported development platform for developers which includes an ARM Cortex processor. Boot xinu under 10 seconds.</a>
+>  <a id="0"name="term0">**BBB**: BeagleBone Black is a low-power, community-supported development platform for developers which includes an ARM Cortex processor and boot xinu under 10 seconds.</a>
 
 ***
 
