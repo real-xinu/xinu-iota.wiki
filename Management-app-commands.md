@@ -7,7 +7,6 @@ Management applications supports the following commands:
 
 * **pcycle  t|b1|b2|NNN**: Powercycle a computer which is assigned as a testbed server (t), the first or second border router (b1, b2), or a node with ID NNN. Note that a testbed server must have been allocated previously with a download command, and the node ID NNN must be between 0 and NNN-1, where NNN was the number of wireless nodes allocated previously. 
 
-
  
 * **delay K**: Delay for K msec. Delay will be important when a command changes the connectivity because RPL will need time to converge or we want to wait until some other change takes place. This command is useful when you want to wait for a specific period of time to make sure the testbed server and the nodes joined to the testbed successfully and ready to run the emulation scenarios.  
 
@@ -30,3 +29,7 @@ Management applications supports the following commands:
   * The neighbors of each node 
 
 * **newtop file**: Change the topology to use the specified file.  Retrieve a copy and also inform the testbed server to use the new topology.	To learn how to generate network topology files please refer to  [Topology generator](https://github.com/real-xinu/xinu-iota/wiki/topgen).			
+
+* **ts_find**: Send a C_TS_REQ message to find testbed server(s) that are running.  The output is a list of IPv4 addresses of machines running testbed servers and the time the server has been running. 
+
+* **ts_check**: Send a C_TS_REQ message to find testbed server(s) that are running.  If more than 1 respond, the management app exits with an error message.
