@@ -37,3 +37,7 @@ Management applications supports the following commands:
 * **tshutdown tserver file**: Send a C_SHUTDOWN message to testbed server and reboot the testbed server with an arbitrary image.
 
 * **getmap**: Send a C_MAP message to testbed server to retrieve the mapping list between the nodes' name and IDs in the current active network topology. 
+
+* **pingall**: Send a C_PINGALL message to testbed server to ping all of the backends which are running the node's image (including the nodes which are not in the current active network topology).
+
+* **names**: it prints the list of names which are associated with the nodes in the current active network topology.
