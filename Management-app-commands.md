@@ -7,5 +7,13 @@ Management applications supports the following commands:
 
 * **pcycle  t|b1|b2|NNN**: Powercycle a computer which is assigned as a testbed server (t), the first or second border router (b1, b2), or a node with ID NNN. Note that a testbed server must have been allocated previously with a download command, and the node ID NNN must be between 0 and NNN-1, where NNN was the number of wireless nodes allocated previously. 
 
+* **xoff  NNN|-all**: Send an XOFF to the node with ID (or name) NNN or to all nodes. This command is for stopping transmission of TYPE B frames between the nodes. 
+
+* **xon  NNN|-all**: Send an XON to the node with ID (or name) NNN or to all nodes. This command is for resuming transmission of TYPE B frames between the nodes. 
+
+
+
+ 
+
 * **delay K**: Delay for K msec. Delay will be important when a command changes the connectivity because RPL will need time to converge or we want to wait until some	other change takes place. 
 					
