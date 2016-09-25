@@ -1,4 +1,4 @@
-**Testbed server** is a customized version of xinu operating system which is responsible for two main tasks:
+**Testbed server** runs a customized version of standard xinu operating system on BBBs which is responsible for two main tasks:
   * Uses [Control Protocol](https://github.com/real-xinu/xinu-iota/wiki/Control_protocol) to accept commands from the [Management application](https://github.com/real-xinu/xinu-iota/wiki/Management-Application).  The management application commands allows the testbed server to setup, control and manage a set of nodes for an emulation scenario. Management application sends message associated with each command over UDP on port 55000 using [Control Protocol](https://github.com/real-xinu/xinu-iota/wiki/Control_protocol). 
   * Uses [Server to node protocol](https://github.com/real-xinu/xinu-iota/wiki/TS-N) to communicate with the nodes over Ethernet. This type of communication is required to satisfy the following requirements:
     * The testbed server requires to communicate with the nodes to provide appropriate responses for a subset of    management application commands such as **nping**, **xon**, **xoff**, **pingall**. 
